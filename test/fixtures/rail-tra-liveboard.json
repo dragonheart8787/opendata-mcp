@@ -1,138 +1,322 @@
 [
   {
     "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "221",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "4215",
     "Direction": 1,
-    "TrainTypeID": "110F",
-    "TrainTypeCode": "3",
-    "TrainTypeName": { "Zh_tw": "自強(DMU3100 型柴聯)", "En": "Tze-Chiang Express" },
+    "TrainTypeID": "1131",
+    "TrainTypeCode": "6",
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
     "TripLine": 0,
     "EndingStationID": "1040",
-    "EndingStationName": { "Zh_tw": "樹林", "En": "Shulin" },
-    "ScheduledArrivalTime": "15:45:00",
-    "ScheduledDepartureTime": "15:48:00",
-    "DelayTime": 1,
-    "SrcUpdateTime": "2026-07-22T15:39:39+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
+    "EndingStationName": {
+      "Zh_tw": "樹林",
+      "En": "Shulin",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "20:56:00",
+    "ScheduledDepartureTime": "20:57:00",
+    "DelayTime": 4,
+    "SrcUpdateTime": "2026-12-07T20:54:00+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
   },
   {
     "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "172",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "554",
     "Direction": 0,
-    "TrainTypeID": "110H",
-    "TrainTypeCode": "11",
-    "TrainTypeName": { "Zh_tw": "自強(3000)(EMU3000 型電車)", "En": "Tze-Chiang 3000 Express " },
-    "TripLine": 1,
-    "EndingStationID": "0930",
-    "EndingStationName": { "Zh_tw": "七堵", "En": "Qidu" },
-    "ScheduledArrivalTime": "15:46:00",
-    "ScheduledDepartureTime": "15:49:00",
-    "DelayTime": 0,
-    "SrcUpdateTime": "2026-07-22T15:41:55+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
-  },
-  {
-    "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "167",
-    "Direction": 1,
-    "TrainTypeID": "110G",
-    "TrainTypeCode": "11",
-    "TrainTypeName": { "Zh_tw": "自強(3000)(EMU3000 型電車)", "En": "Tze-Chiang 3000 Express " },
-    "TripLine": 1,
-    "EndingStationID": "6000",
-    "EndingStationName": { "Zh_tw": "臺東", "En": "Taitung" },
-    "ScheduledArrivalTime": "15:51:00",
-    "ScheduledDepartureTime": "15:54:00",
-    "DelayTime": 3,
-    "SrcUpdateTime": "2026-07-22T15:41:10+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
-  },
-  {
-    "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "238",
-    "Direction": 0,
-    "TrainTypeID": "110F",
-    "TrainTypeCode": "3",
-    "TrainTypeName": { "Zh_tw": "自強(DMU3100 型柴聯)", "En": "Tze-Chiang Express" },
-    "TripLine": 0,
+    "TrainTypeID": "1110",
+    "TrainTypeCode": "4",
+    "TrainTypeName": {
+      "Zh_tw": "莒光(無身障座位)",
+      "En": "Chu-Kuang Express",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 2,
     "EndingStationID": "7000",
-    "EndingStationName": { "Zh_tw": "花蓮", "En": "Hualien" },
-    "ScheduledArrivalTime": "15:51:00",
-    "ScheduledDepartureTime": "15:53:00",
-    "DelayTime": 1,
-    "SrcUpdateTime": "2026-07-22T15:41:26+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
+    "EndingStationName": {
+      "Zh_tw": "花蓮",
+      "En": "Hualien",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:02:00",
+    "ScheduledDepartureTime": "21:05:00",
+    "DelayTime": 4,
+    "SrcUpdateTime": "2026-12-07T20:57:31+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
   },
   {
     "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "175",
-    "Direction": 1,
-    "TrainTypeID": "1108",
-    "TrainTypeCode": "3",
-    "TrainTypeName": { "Zh_tw": "自強(推拉式自強號且無自行車車廂)", "En": "Tze-Chiang Express" },
-    "TripLine": 1,
-    "EndingStationID": "5050",
-    "EndingStationName": { "Zh_tw": "潮州", "En": "Chaozhou" },
-    "ScheduledArrivalTime": "15:55:00",
-    "ScheduledDepartureTime": "16:00:00",
-    "DelayTime": 1,
-    "SrcUpdateTime": "2026-07-22T15:38:47+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
-  },
-  {
-    "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "434",
-    "Direction": 0,
-    "TrainTypeID": "110G",
-    "TrainTypeCode": "11",
-    "TrainTypeName": { "Zh_tw": "自強(3000)(EMU3000 型電車)", "En": "Tze-Chiang 3000 Express " },
-    "TripLine": 0,
-    "EndingStationID": "4340",
-    "EndingStationName": { "Zh_tw": "新左營", "En": "Xinzuoying" },
-    "ScheduledArrivalTime": "15:58:00",
-    "ScheduledDepartureTime": "16:02:00",
-    "DelayTime": 0,
-    "SrcUpdateTime": "2026-07-22T15:41:10+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
-  },
-  {
-    "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "1211",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "1263",
     "Direction": 1,
     "TrainTypeID": "1131",
     "TrainTypeCode": "6",
-    "TrainTypeName": { "Zh_tw": "區間", "En": "Local Train" },
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
     "TripLine": 0,
     "EndingStationID": "1210",
-    "EndingStationName": { "Zh_tw": "新竹", "En": "Hsinchu" },
-    "ScheduledArrivalTime": "16:03:00",
-    "ScheduledDepartureTime": "16:04:00",
-    "DelayTime": 1,
-    "SrcUpdateTime": "2026-07-22T15:35:03+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
+    "EndingStationName": {
+      "Zh_tw": "新竹",
+      "En": "Hsinchu",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:02:00",
+    "ScheduledDepartureTime": "21:03:00",
+    "DelayTime": 3,
+    "SrcUpdateTime": "2026-12-07T20:57:57+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
   },
   {
     "StationID": "1000",
-    "StationName": { "Zh_tw": "臺北", "En": "Taipei" },
-    "TrainNo": "1214",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "142",
+    "Direction": 0,
+    "TrainTypeID": "1108",
+    "TrainTypeCode": "3",
+    "TrainTypeName": {
+      "Zh_tw": "自強(推拉式自強號且無自行車車廂)",
+      "En": "Tze-Chiang Express",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 1,
+    "EndingStationID": "0930",
+    "EndingStationName": {
+      "Zh_tw": "七堵",
+      "En": "Qidu",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:10:00",
+    "ScheduledDepartureTime": "21:14:00",
+    "DelayTime": 0,
+    "SrcUpdateTime": "2026-12-07T20:57:45+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "4221",
+    "Direction": 1,
+    "TrainTypeID": "1131",
+    "TrainTypeCode": "6",
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 0,
+    "EndingStationID": "1150",
+    "EndingStationName": {
+      "Zh_tw": "北湖",
+      "En": "Beihu",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:13:00",
+    "ScheduledDepartureTime": "21:15:00",
+    "DelayTime": 2,
+    "SrcUpdateTime": "2026-12-07T20:56:31+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "288",
+    "Direction": 0,
+    "TrainTypeID": "1107",
+    "TrainTypeCode": "2",
+    "TrainTypeName": {
+      "Zh_tw": "普悠瑪(普悠瑪)",
+      "En": "Puyuma Express",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 1,
+    "EndingStationID": "7000",
+    "EndingStationName": {
+      "Zh_tw": "花蓮",
+      "En": "Hualien",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:17:00",
+    "ScheduledDepartureTime": "21:20:00",
+    "DelayTime": 3,
+    "SrcUpdateTime": "2026-12-07T20:53:50+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "235",
+    "Direction": 1,
+    "TrainTypeID": "1107",
+    "TrainTypeCode": "2",
+    "TrainTypeName": {
+      "Zh_tw": "普悠瑪(普悠瑪)",
+      "En": "Puyuma Express",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 0,
+    "EndingStationID": "1040",
+    "EndingStationName": {
+      "Zh_tw": "樹林",
+      "En": "Shulin",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:19:00",
+    "ScheduledDepartureTime": "21:22:00",
+    "DelayTime": 0,
+    "SrcUpdateTime": "2026-12-07T20:51:50+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "2234",
     "Direction": 0,
     "TrainTypeID": "1131",
     "TrainTypeCode": "6",
-    "TrainTypeName": { "Zh_tw": "區間", "En": "Local Train" },
-    "TripLine": 0,
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 1,
     "EndingStationID": "0900",
-    "EndingStationName": { "Zh_tw": "基隆", "En": "Keelung" },
-    "ScheduledArrivalTime": "16:05:00",
-    "ScheduledDepartureTime": "16:07:00",
+    "EndingStationName": {
+      "Zh_tw": "基隆",
+      "En": "Keelung",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:23:00",
+    "ScheduledDepartureTime": "21:25:00",
+    "DelayTime": 2,
+    "SrcUpdateTime": "2026-12-07T20:55:59+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "2234",
+    "Direction": 0,
+    "TrainTypeID": "1131",
+    "TrainTypeCode": "6",
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 1,
+    "EndingStationID": "0900",
+    "EndingStationName": {
+      "Zh_tw": "基隆",
+      "En": "Keelung",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:23:00",
+    "ScheduledDepartureTime": "21:25:00",
+    "DelayTime": 1,
+    "SrcUpdateTime": "2026-12-07T20:55:59+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
+  },
+  {
+    "StationID": "1000",
+    "StationName": {
+      "Zh_tw": "臺北",
+      "En": "Taipei",
+      "Ja": null,
+      "Ko": null
+    },
+    "TrainNo": "1267",
+    "Direction": 1,
+    "TrainTypeID": "1131",
+    "TrainTypeCode": "6",
+    "TrainTypeName": {
+      "Zh_tw": "區間",
+      "En": "Local Train",
+      "Ja": null,
+      "Ko": null
+    },
+    "TripLine": 1,
+    "EndingStationID": "3160",
+    "EndingStationName": {
+      "Zh_tw": "苗栗",
+      "En": "Miaoli",
+      "Ja": null,
+      "Ko": null
+    },
+    "ScheduledArrivalTime": "21:24:00",
+    "ScheduledDepartureTime": "21:27:00",
     "DelayTime": 0,
-    "SrcUpdateTime": "2026-07-22T15:41:51+08:00",
-    "UpdateTime": "2026-07-22T15:42:04+08:00"
+    "SrcUpdateTime": "2026-12-07T20:55:13+08:00",
+    "UpdateTime": "2026-12-07T20:58:10+08:00"
   }
 ]
